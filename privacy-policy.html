@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CHESS MASTER</title>
+  <meta name="description" content="Privacy Policy for the CHESS MASTER Android application (com.aistudio.chessmaster.chssabc)." />
+  <style>
+    :root {
+      --bg: #080d1a;
+      --bg-elevated: #0f172a;
+      --card: #131d36;
+      --card-soft: rgba(30, 41, 74, 0.55);
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #e8eef9;
+      --text-muted: #9fb0cc;
+      --accent-blue: #3b82f6;
+      --accent-purple: #8b5cf6;
+      --accent-cyan: #38bdf8;
+      --ok: #10b981;
+      --ok-bg: rgba(16, 185, 129, 0.12);
+      --warn: #f59e0b;
+      --warn-bg: rgba(245, 158, 11, 0.12);
+      --warn-border: rgba(245, 158, 11, 0.42);
+      --missing: #fb7185;
+      --missing-bg: rgba(251, 113, 133, 0.12);
+      --missing-border: rgba(251, 113, 133, 0.4);
+      --radius: 14px;
+      --shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.68;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse 80% 50% at 15% -10%, rgba(59, 130, 246, 0.22), transparent 60%),
+        radial-gradient(ellipse 70% 45% at 85% 0%, rgba(139, 92, 246, 0.20), transparent 55%),
+        var(--bg);
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.88em;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border);
+      padding: 0.14em 0.42em;
+      border-radius: 6px;
+      color: #cfe0ff;
+      word-break: break-word;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header / Hero */
+    .hero {
+      padding: 48px 0 36px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.65) 0%, rgba(8, 13, 26, 0) 100%);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+      box-shadow: 0 8px 24px rgba(59, 130, 246, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #fff;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .btn-print {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-print:hover, .btn-print:focus-visible {
+      background: #1c2a4d;
+      border-color: rgba(59, 130, 246, 0.55);
+      outline: none;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      background: linear-gradient(90deg, #ffffff 0%, #c7d9ff 55%, #d8c8ff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-lead {
+      margin: 0 0 24px;
+      max-width: 72ch;
+      color: var(--text-muted);
+      font-size: 1.04rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+    }
+
+    .meta-item {
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 15px;
+    }
+
+    .meta-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .meta-value {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #fff;
+      word-break: break-word;
+    }
+
+    /* Badges / Placeholders */
+    .placeholder {
+      display: inline-block;
+      background: var(--missing-bg);
+      color: #fecdd3;
+      border: 1px dashed var(--missing-border);
+      border-radius: 6px;
+      padding: 0.05em 0.45em;
+      font-family: var(--font-mono);
+      font-size: 0.85em;
+      font-weight: 600;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge-ok {
+      background: var(--ok-bg);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .badge-warn {
+      background: var(--warn-bg);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+    }
+
+    .badge-muted {
+      background: rgba(148, 163, 184, 0.14);
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    /* Layout */
+    .layout {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 28px;
+      padding: 36px 0 64px;
+      align-items: start;
+    }
+
+    /* Table of Contents */
+    .toc {
+      position: sticky;
+      top: 24px;
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      backdrop-filter: blur(8px);
+    }
+
+    .toc-title {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+    }
+
+    .toc ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 6px;
+    }
+
+    .toc a {
+      display: block;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .toc a:hover, .toc a:focus-visible {
+      background: rgba(59, 130, 246, 0.15);
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* Main Content Cards */
+    .content {
+      display: grid;
+      gap: 22px;
+    }
+
+    .policy-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 20px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #fff;
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+      margin-top: 2px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.32rem;
+      font-weight: 750;
+      color: #fff;
+      line-height: 1.3;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #dce7ff;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 7px;
+      color: var(--text);
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .summary-tile {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px;
+    }
+
+    .summary-tile h4 {
+      margin: 0 0 6px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .summary-tile p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0 6px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      padding: 11px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: rgba(15, 23, 42, 0.9);
+      color: #cbd8f0;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:nth-child(even) td {
+      background: rgba(15, 23, 42, 0.35);
+    }
+
+    /* Callout boxes */
+    .callout {
+      margin: 14px 0;
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: rgba(59, 130, 246, 0.1);
+      border-left: 3px solid var(--accent-blue);
+      font-size: 0.93rem;
+      color: #dce9ff;
+    }
+
+    .callout.warn {
+      background: var(--warn-bg);
+      border-left-color: var(--warn);
+      color: #fef3c7;
+    }
+
+    /* Contact Box */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .contact-item {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px;
+    }
+
+    .contact-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    /* Responsive */
+    @media (max-width: 880px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding-top: 24px;
+      }
+
+      .toc {
+        position: static;
+      }
+
+      .toc ol {
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      }
+
+      .policy-card {
+        padding: 22px 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .hero {
+        padding: 30px 0 24px;
+      }
+
+      .policy-card {
+        padding: 18px 16px;
+      }
+
+      .btn-print {
+        width: 100%;
+      }
+    }
+
+    /* Print */
+    @media print {
+      :root {
+        --bg: #ffffff;
+        --card: #ffffff;
+        --card-soft: #f8fafc;
+        --border: #cbd5e1;
+        --text: #0f172a;
+        --text-muted: #475569;
+      }
+
+      body {
+        background: #ffffff;
+        color: #0f172a;
+        font-size: 11pt;
+      }
+
+      .hero {
+        background: none;
+        padding: 0 0 16px;
+      }
+
+      h1 {
+        background: none;
+        color: #0f172a;
+        -webkit-text-fill-color: #0f172a;
+      }
+
+      h2, h3, h4, .brand-name, .meta-value {
+        color: #0f172a;
+      }
+
+      code {
+        background: #f1f5f9;
+        color: #0f172a;
+        border-color: #cbd5e1;
+      }
+
+      .placeholder {
+        background: #fff1f2;
+        color: #9f1239;
+        border-color: #fb7185;
+      }
+
+      .callout.warn {
+        background: #fffbeb;
+        color: #78350f;
+        border-color: #f59e0b;
+      }
+
+      .callout {
+        background: #eff6ff;
+        color: #1e3a8a;
+      }
+
+      .btn-print, .toc {
+        display: none;
+      }
+
+      .layout {
+        display: block;
+        padding: 16px 0;
+      }
+
+      .policy-card {
+        box-shadow: none;
+        break-inside: avoid;
+        margin-bottom: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="brand-row">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">&#9812;</div>
+          <div>
+            <div class="brand-name">CHESS MASTER</div>
+            <div class="brand-sub">Android Application &bull; Privacy Policy</div>
+          </div>
+        </div>
+        <button class="btn-print" type="button" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+
+      <h1>Privacy Policy</h1>
+      <p class="hero-lead">
+        This Privacy Policy explains how <strong>CHESS MASTER</strong> handles information when you use the Android application. It has been drafted strictly from an inspection of the app's actual source code, permissions, and Firebase configuration&mdash;without inventing data practices, company details, or contact information.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-item">
+          <div class="meta-label">Application Name</div>
+          <div class="meta-value">CHESS MASTER</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Android Package Name</div>
+          <div class="meta-value"><code>com.aistudio.chessmaster.chssabc</code></div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">App Version Inspected</div>
+          <div class="meta-value">1.0 (versionCode 1) &bull; Android 7.0+ (API 24&ndash;36)</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Effective Date</div>
+          <div class="meta-value"><span class="placeholder">[INSERT EFFECTIVE DATE]</span></div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Developer / Legal Entity</div>
+          <div class="meta-value"><span class="placeholder">[INSERT DEVELOPER OR COMPANY NAME]</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <nav class="toc" aria-label="Privacy Policy Sections">
+      <div class="toc-title">On This Page</div>
+      <ol>
+        <li><a href="#information-collected">1. Information Collected</a></li>
+        <li><a href="#firebase-processing">2. Firebase Data Processing</a></li>
+        <li><a href="#gemini-ai">3. Gemini AI Data Processing</a></li>
+        <li><a href="#profile-history">4. Profile &amp; Match History</a></li>
+        <li><a href="#data-security">5. Data Security</a></li>
+        <li><a href="#retention-deletion">6. Retention &amp; Deletion</a></li>
+        <li><a href="#childrens-privacy">7. Children's Privacy</a></li>
+        <li><a href="#contact">8. Contact Information</a></li>
+        <li><a href="#changes">9. Changes to This Policy</a></li>
+      </ol>
+    </nav>
+
+    <div class="content">
+      <!-- Overview Snapshot -->
+      <section class="policy-card" aria-label="Privacy at a glance">
+        <div class="section-header">
+          <div class="section-num" aria-hidden="true">&#10003;</div>
+          <div>
+            <h2>Privacy at a Glance</h2>
+          </div>
+        </div>
+        <p>Based on the current version of the CHESS MASTER Android application (<code>1.0</code>):</p>
+        <div class="summary-grid">
+          <div class="summary-tile">
+            <h4>No User Accounts or Sign-In</h4>
+            <p>No registration, password, email address, phone number, or Google Sign-In is required or implemented.</p>
+          </div>
+          <div class="summary-tile">
+            <h4>Local-Only Profile &amp; History</h4>
+            <p>Your editable username, ELO rating, XP, win/loss/draw stats, and match history are stored on your device only.</p>
+          </div>
+          <div class="summary-tile">
+            <h4>AI Uses Board Positions Only</h4>
+            <p>Only the chess position (FEN), last move, and difficulty level are sent to Gemini AI via Firebase AI Logic.</p>
+          </div>
+          <div class="summary-tile">
+            <h4>No Ads or Analytics SDKs</h4>
+            <p>No advertising SDKs, Firebase Analytics, Crashlytics, or third-party tracking libraries are included.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. Information Collected -->
+      <section class="policy-card" id="information-collected">
+        <div class="section-header">
+          <div class="section-num">1</div>
+          <h2>Information Collected</h2>
+        </div>
+        <p>
+          CHESS MASTER does <strong>not</strong> require you to create an account and does <strong>not</strong> directly collect personal identifiers such as your legal name, email address, phone number, physical address, photos, contacts, or precise location.
+        </p>
+
+        <h3>A. Information Stored Locally on Your Device</h3>
+        <p>The app creates and stores the following gameplay data inside private on-device storage (Android <code>SharedPreferences</code>):</p>
+        <ul>
+          <li><strong>Display Username:</strong> Defaults to <code>"Chess Player"</code> and can be changed by you inside the app. This name is not uploaded by the app to developer servers or included in AI requests.</li>
+          <li><strong>Player Rating &amp; Progress:</strong> Current ELO rating (starts at <code>1200</code>), XP points, and win/loss/draw totals.</li>
+          <li><strong>Match History:</strong> Records of completed matches and solved puzzles, including opponent label, result (Victory, Defeat, or Draw), ELO rating before and after, ELO change, game mode, date, and a timestamp-based record ID.</li>
+          <li><strong>Internal State Flag:</strong> A migration flag (<code>stats_reset_v3</code>) used internally to initialize default statistics.</li>
+        </ul>
+        <p>
+          <em>Note:</em> Board theme and sound toggle preferences are currently kept only in temporary app memory while the app is open and are not saved to persistent storage.
+        </p>
+
+        <h3>B. Data Processed During AI &amp; App Verification Requests</h3>
+        <ul>
+          <li><strong>Chess Position &amp; Move Data:</strong> When playing against the Computer or requesting coaching tips after a move, the app transmits the chessboard state in standard FEN (Forsyth&ndash;Edwards Notation), the selected AI difficulty label, and (for coaching tips) the last move played.</li>
+          <li><strong>App Attestation &amp; Security Data:</strong> In release builds, Firebase App Check uses Google reCAPTCHA Enterprise to verify that requests originate from the genuine app rather than abusive bots. In debug builds only, a debug verification token passed via launch intent is stored locally.</li>
+          <li><strong>Standard Network Metadata:</strong> As with any internet request, network-level technical data (such as IP address, device/OS metadata, and request timestamps) may be processed by Google/Firebase servers to deliver responses and prevent abuse.</li>
+        </ul>
+
+        <h3>C. What CHESS MASTER Does NOT Collect</h3>
+        <ul>
+          <li>No email addresses, phone numbers, passwords, or OAuth/Google account credentials.</li>
+          <li>No payment or billing information (no in-app purchases or subscriptions are implemented).</li>
+          <li>No camera, microphone, contacts, SMS, call log, calendar, media library, or
